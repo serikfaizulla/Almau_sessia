@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" fill="none">
+  <defs><linearGradient id="bg" x1="50" y1="22" x2="640" y2="546" gradientUnits="userSpaceOnUse"><stop stop-color="#EDF1F7"/><stop offset="1" stop-color="#DEE6EE"/></linearGradient><linearGradient id="mouse" x1="274" y1="151" x2="452" y2="418" gradientUnits="userSpaceOnUse"><stop stop-color="#77869A"/><stop offset="1" stop-color="#414C5D"/></linearGradient></defs>
+  <rect width="720" height="560" rx="32" fill="url(#bg)"/><circle cx="139" cy="116" r="82" fill="#fff" fill-opacity=".36"/><ellipse cx="364" cy="427" rx="127" ry="18" fill="#929FB1" fill-opacity=".21"/>
+  <path d="M360 118c-62 0-103 52-103 126v73c0 80 42 128 103 128s103-48 103-128v-73c0-74-41-126-103-126Z" fill="url(#mouse)"/><path d="M360 120v119m0 0 74-39m-74 39-74-39" stroke="#A7B4C5" stroke-opacity=".5" stroke-width="2"/><rect x="352" y="163" width="16" height="42" rx="8" fill="#293342"/><rect x="357" y="169" width="6" height="23" rx="3" fill="#7BD5CB"/><path d="M269 246h182" stroke="#9EACBD" stroke-opacity=".24" stroke-width="2"/>
+</svg>
